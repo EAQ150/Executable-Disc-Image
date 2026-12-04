@@ -44,8 +44,4 @@ To build your own version, all you have to do is download one of the versions yo
 <br>
 <br>
 
-> [!NOTE]
->
-> I am juggling this and another project at the same time, so I hope that you'll be able to make a lot of <strong>sound</strong> with the next project.
-
-![Static Badge](https://img.shields.io/badge/Development-Active-brightgreen) ![Static Badge](https://img.shields.io/badge/Status-Slowed_Development-orange) ![Static Badge](https://img.shields.io/badge/Version-V1.0.3-blue) ![Static Badge](https://img.shields.io/badge/Language-C-purple) ![Static Badge](https://img.shields.io/badge/Stars-1-yellow)
+![Static Badge](https://img.shields.io/badge/Development-Active-brightgreen) ![Static Badge](https://img.shields.io/badge/Status-Paused_Development-yellow) ![Static Badge](https://img.shields.io/badge/Version-V1.0.3-blue) ![Static Badge](https://img.shields.io/badge/Language-C-purple) ![Static Badge](https://img.shields.io/badge/Stars-1-yellow)

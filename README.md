@@ -30,7 +30,7 @@ EDI is short for Executable Disc Image, and is meant to be the executable versio
 > 
 > You are free to contribute to this is you believe you can help further the project.
 >
-> THE WINDOWS INSTALL DOESN'T WORK. I ONLY REALIZED THIS WHEN I WAS GOING TO TEST AND SAW A FOLDER MISMATCH. I will make a separate download for Windows devices 10+ when it has a solid base.
+> No Windows Support
 
 
 <hr>

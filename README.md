@@ -36,7 +36,7 @@ EDI is short for Executable Disc Image, and is meant to be the executable versio
 <hr>
 <br>
 <h2>Roadmap</h2>
-<li>I am stepping away for a bit to work on a project called Aqua OS. You will see an update when I get to it, but development has not stopped.</li>
+<li>I am stepping away for a bit to work on RealSynth. You will see an update when I get to it, but development has not stopped.</li>
 
 <h2>Custom Builds</h2>
 To build your own version, all you have to do is download one of the versions you'd like to build, edit it, and then compile the C, and zip it up. You may need to change install.sh if you intend on adding new files or adding compatibility for other operating systems. If you do build your own version, please give credit, as this took a while to make.

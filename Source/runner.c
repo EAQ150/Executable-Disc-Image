@@ -134,6 +134,7 @@ int check_ram_safety(unsigned long total_size, int use_ram) {
     if (needed_mb > available_mb) {
         fprintf(stderr, "[EDI] WARNING: Insufficient RAM available\n");
         fprintf(stderr, "[EDI] Available: %lu MB, Needed: %lu MB\n", available_mb, needed_mb);
+		fprintf(stderr, "[EDI] Please note that continuing can cause severe damage to your system.")
         printf("[EDI] Continue anyway? (y/n): ");
         fflush(stdout);
 
@@ -160,6 +161,7 @@ Options parse_arguments(int argc, char *argv[]) {
         if (strcmp(argv[i], "--ram") == 0) {
             if (i + 1 >= argc) {
                 fprintf(stderr, "[EDI] --ram flag requires a value (true or false)\n");
+				fprintf(stderr, "[EDI] Stopped.\n")
                 exit(1);
             }
             int result = parse_bool_flag(argv[i + 1]);
